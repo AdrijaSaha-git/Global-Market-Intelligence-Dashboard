@@ -1,0 +1,17 @@
+company,sector,region,year,revenue_usd_billion
+Alpha Pharma,Pharma,US,2019,25
+Alpha Pharma,Pharma,US,2020,27
+Alpha Pharma,Pharma,US,2021,30
+Alpha Pharma,Pharma,US,2022,33
+Beta Health,Pharma,EU,2019,18
+Beta Health,Pharma,EU,2020,19
+Beta Health,Pharma,EU,2021,21
+Beta Health,Pharma,EU,2022,22
+FreshFoods Co,FMCG,APAC,2019,12
+FreshFoods Co,FMCG,APAC,2020,13
+FreshFoods Co,FMCG,APAC,2021,15
+FreshFoods Co,FMCG,APAC,2022,17
+GlobalSnacks,FMCG,US,2019,20
+GlobalSnacks,FMCG,US,2020,22
+GlobalSnacks,FMCG,US,2021,23
+GlobalSnacks,FMCG,US,2022,25
