@@ -1,7 +1,7 @@
 # Global Market Intelligence Dashboard
 
-This project simulates a **market intelligence dashboard** using company revenue data 
-(e.g., Fortune 500, Pharma, FMCG).
+A compact analytics project that analyzes multi-year company revenue data to generate actionable business insights.
+It computes CAGR, studies market share, and visualizes revenue trends, producing presentation-ready charts.
 
 ## Project Goals
 
