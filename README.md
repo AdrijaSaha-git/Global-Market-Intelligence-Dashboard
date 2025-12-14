@@ -3,7 +3,7 @@
 A compact analytics project that analyzes multi-year company revenue data to generate actionable business insights.
 It computes CAGR, studies market share, and visualizes revenue trends, producing presentation-ready charts.
 
-## Project Goals
+## Project Goals 💻
 
 - Load company revenue data from Excel
 - Perform basic EDA:
@@ -14,7 +14,7 @@ It computes CAGR, studies market share, and visualizes revenue trends, producing
 - Simple time-series analysis
 - Export presentation-ready charts (PNG) for use in slides
 
-## Tech Stack
+## Tech Stack 🛠️ 
 
 - Python
 - Excel
